@@ -1,0 +1,234 @@
+\documentclass[11pt]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,amsthm,microtype}
+\usepackage[margin=1in]{geometry}
+\newtheorem{theorem}{Theorem}
+\newcommand{\Om}{\Omega}
+\newcommand{\D}{\mathcal D}
+\newcommand{\dd}{\,\mathrm d}
+\newcommand{\Tr}{\operatorname{Tr}}
+\newcommand{\pv}{\operatorname{pv}}
+\title{A nonpolar zero set of an interacting fermionic\protect\\ground-state density}
+\author{}
+\date{}
+\begin{document}
+\maketitle
+\begin{abstract}
+On a product of two planar annuli we construct a two-fermion Dirichlet
+ground state whose density vanishes on an interior hypersurface. The real
+symmetric pair potential is infinitesimally Laplace form bounded. The
+construction uses a half turn of phase around a nonseparating cut, a
+principal-value distribution, and a finite positive trace penalty. The
+ground state is simple in the antisymmetric space. Adding a positive
+one-body surface measure leaves it unchanged.
+\end{abstract}
+
+\begin{theorem}
+Let $A=\{z\in\mathbb R^2:1<|z|<2\}$ and $\Om=A\times A\subset\mathbb R^4$.
+There is a nonzero real exchange-symmetric distribution $w$ on $\Om^2$
+such that for every $\epsilon>0$,
+\[
+ |\langle w,|u|^2\rangle|\le\epsilon\|\nabla u\|_2^2+C_\epsilon\|u\|_2^2
+ \qquad (u\in C_c^\infty(\Om^2)),
+\]
+and $-\Delta_x-\Delta_y+2w(x,y)$ on
+$\D=H^1_0(\Om^2)_{\rm asym}$ has a simple lowest eigenvalue zero.
+Its density vanishes on a set of positive relative $H^1$ capacity.
+The same density occurs for two external potentials not differing by a
+constant, with this same $w$.
+\end{theorem}
+
+The factor two counts ordered pairs as in Corso~\cite{corso}, (2.2).
+We start with $v=0$. Corso's Theorem 2.2 gives the uniqueness criterion,
+and Theorem 2.4 gives positivity without interactions. A different example
+in Canc\`es et al.~\cite{cances}, Appendix B, has a line of zeros in three
+dimensions, which is polar (use logarithmic radial cutoffs transverse to
+each bounded segment). Here the distinction between a cut and a separating
+wall is essential. At a separating wall with zero trace, restrictions to
+different particle counts on the two sides preserve antisymmetry and split
+the energy. We instead keep just two nodal regions exchanged by permutation.
+
+\section{A smooth state with two nodal regions}
+Use polar coordinates $x=(r,t;s,b)$ on the two annuli, and write
+$y=(R,T;S,B)$. Angles are modulo $2\pi$; in formulas involving half angles
+we use real lifts. Define
+\[
+ p(r)=r^{-1/2}\sin(\pi(r-1)),\qquad f(t)=\sin(t/2),\qquad
+ h(t)=(t-\sin t)/2,
+\]
+\[
+ a(x)=p(r)p(s)f(t),\qquad D=b-B+h(t)-h(T),\qquad
+ U(x,y)=a(x)a(y)\sin D .
+\]
+Increasing $t$ or $T$ by $2\pi$ reverses both the corresponding $f$ and
+$\sin D$. Thus $U$ is single valued, smooth up to the boundary, real,
+antisymmetric, nonzero, and has zero Dirichlet trace. Put
+\[
+ F=\{x:t=0\pmod{2\pi}\},\quad
+ Z=\{(x,y):D=0\pmod\pi\},\quad
+ N=(F\times\Om)\cup(\Om\times F)\cup Z .
+\]
+This is precisely the interior zero set of $U$. Off the cuts take
+$0<t,T<2\pi$. The change of circular coordinates $(b,B)\mapsto(D,B)$
+is then a diffeomorphism of the two-torus for each $t,T$. The complement
+of $N$ consists of exactly two connected product regions in these coordinates:
+$0<D<\pi$ and $\pi<D<2\pi$, with all four radii free and $B$ circular.
+They are exchanged by $x\leftrightarrow y$. Denote them by $G_+,G_-$.
+
+\section{The inverse potential}
+Set
+\[
+ L(x)=-2\pi^2-\frac{3}{4s^2}-\frac{h'(t)^2}{r^2},\qquad
+ C(x,y)=\frac{\sin t}{r^2}-\frac{\sin T}{R^2} .
+\]
+The unpenalized total potential is the distribution
+\begin{equation}\label{potential}
+ V=L(x)+L(y)+C(x,y)\,\partial_b\log|\sin D| .
+\end{equation}
+The derivative is distributional in the circular variable $b$. The
+Euclidean volume element in these coordinates is
+\[
+ \dd x\dd y=r s R S\dd r\dd t\dd s\dd b\dd R\dd T\dd S\dd B .
+\]
+It is the periodic principal value of $\cot D$: integration by parts away
+from intervals of radius $\delta$ about the zeros gives cancelling boundary
+terms up to $O(\delta|\log\delta|)$. In particular it changes sign under
+exchange, so $V$ is symmetric. Locally in any lifts,
+$\sin D\,\partial_b\log|\sin D|=\cos D$ as distributions.
+
+Indeed $p''+p'/r=(-\pi^2+1/(4r^2))p$, $f''=-f/4$, and
+\[
+ 2f'h'+fh''=f\sin t .
+\]
+Applying the polar Laplacians, the $t$ derivative contributes
+$r^{-2}a(x)a(y)[(-1/4-h'(t)^2)\sin D+\sin t\cos D]$,
+and the $b$ derivative contributes $-U/s^2$. The second particle has the
+opposite sign in the cosine term. Consequently
+\[
+ (\Delta_x+\Delta_y)U=(L(x)+L(y))U+C(x,y)a(x)a(y)\cos D=VU
+\]
+globally in distributions, with no division by a vanishing amplitude.
+
+We detail the form bound. Write $\ell=\log|\sin D|$. Its squared integral
+in $b$ is a finite constant independent of all other coordinates.
+The circle inequality
+\begin{equation}\label{circle}
+ \|g\|_\infty^2\le (2\pi)^{-1}\|g\|_2^2+2\|g\|_2\|g'\|_2
+\end{equation}
+follows by integrating the derivative of $|g|^2$ from a point at or below
+the mean. Applying it on each fiber, then Cauchy--Schwarz, gives
+\[
+ \|\ell u\|_2^2\le c(\|u\|_2^2+\|u\|_2\|\nabla u\|_2),
+\]
+since $|\partial_b u|\le 2|\nabla u|$. As $C$ is independent of $b$,
+\[
+ |\langle C\partial_b\ell,|u|^2\rangle|
+ \le 2\|C\|_\infty\|\ell u\|_2\|\partial_bu\|_2
+ \le \epsilon\|\nabla u\|_2^2+c_\epsilon\|u\|_2^2
+\]
+by Young's inequality. The remaining terms are bounded. Thus the form
+$q_0[u]=\|\nabla u\|_2^2+\langle V,|u|^2\rangle$ extends continuously
+on $H^1_0$ by polarization and density, and
+\begin{equation}\label{coercive}
+ q_0[u]\ge\tfrac12\|\nabla u\|_2^2-c_0\|u\|_2^2 .
+\end{equation}
+The distributional equation gives $q_0(U,u)=0$ for every such $u$:
+first test against compactly supported smooth functions (localize $U$
+by a cutoff equal to one near the test support), then use continuity.
+
+\section{Making the eigenstate lowest with a finite penalty}
+Define a positive measure $\mu$ by summing the three angular deltas
+\[
+ \delta_{2\pi}(t)+\delta_{2\pi}(T)+\delta_\pi(D)
+\]
+against the volume element. Here $\delta_P$ is the comb of unit point
+masses at multiples of $P$: the first two terms evaluate in $t,T$
+respectively, and the last sums the two roots in $b$ on its circle.
+This prescription is independent of lifts and exchange symmetric (for
+the last term one may equally integrate in $B$). By~\eqref{circle},
+\[
+ m[u]:=\int |\Tr u|^2\dd\mu
+ \le c(\|u\|_2^2+\|u\|_2\|\nabla u\|_2).
+\]
+Thus $m$ is infinitesimally form bounded and $m[U]=0$.
+
+We claim that on $\D\cap\ker m$, $q_0$ is nonnegative and its zero space
+is precisely $\mathbb C U$. In fact a zero trace on all three sheets and
+the exterior boundary puts $u|_{G_\pm}$ in $H^1_0(G_\pm)$. To see this
+without any regularity assumption on a slit domain, pull back to the
+products of intervals and a circle described in Section 1. The coordinate
+maps and their local inverses have uniformly bounded derivatives and
+Jacobian bounded away from zero. The two faces at each slit have the same
+zero trace by smooth approximation before cutting. The $D$ faces likewise
+have zero trace by the last term of $m$, and the radial faces by the
+Dirichlet condition. The zero-trace theorem on the product (or in circle
+charts with a partition of unity) gives approximation by smooth functions
+compactly supported in each region. Mapping back and extending by zero
+gives $H^1_0(\Om^2)$ convergence. In particular the two energies add,
+by continuity and disjoint supports of the approximants.
+
+On either region $G$, for $z\in C_c^\infty(G)$, integration by parts gives
+\[
+ q_0[z]=\int_G |U|^2 |\nabla(z/U)|^2 .
+\]
+For $z\in H^1_0(G)$ this implies nonnegativity and bounds the same integral
+on every compact subregion by $q_0[z]$, by approximation since $1/U$ is
+smooth there. Equality at zero forces $z/U$ constant by connectedness.
+Antisymmetry equates the constants on the exchanged regions, proving the
+claim.
+
+For a definite choice of coupling let
+\[
+ M=1+\sup\left(\{0\}\cup
+ \left\{\frac{-q_0[u]}{m[u]}:u\in\D,\ u\perp U,\ \|u\|_2=1,
+ \ q_0[u]<0\right\}\right).
+\]
+This number is finite. Indeed even on the larger normalized orthogonal
+set with $q_0[u]\le0$, $m$ is bounded away from zero if the set is nonempty.
+Otherwise~\eqref{coercive} gives a bounded $H^1_0$ sequence with $m\to0$.
+A subsequence converges weakly in $H^1_0$ and strongly in $L^2$ by Rellich
+compactness. The limit is still normalized, antisymmetric and orthogonal
+to $U$. Weak lower semicontinuity gives $m=0$ and $q_0\le0$ at the limit:
+for the latter use the continuous nonnegative form $q_0+c_0\|\cdot\|_2^2$
+and strong $L^2$ convergence. This contradicts the claim. The numerator
+is bounded above by~\eqref{coercive}.
+
+Now take
+\[
+ \boxed{\displaystyle w=\tfrac12(V+M\mu).}
+\]
+This is nonzero: away from $Z$ the distribution $V$ is smooth and cannot
+cancel the cut measures. Moreover, the measure on $Z$ couples the two
+particles: locally near $Z$ away from the cuts, the principal value is
+odd in the transverse coordinate $D$ about its zero modulo $\pi$, and
+cannot cancel the delta there. The form $q_0+Mm$ annihilates $U$ and is strictly
+positive on every nonzero vector of $\D$ orthogonal to $U$, by the claim
+and the choice of $M$. Orthogonal decomposition proves the asserted
+minimality and simplicity. The two-sided form estimates also give closedness
+after a constant shift by equivalence with the $H^1$ norm.
+
+\section{Density and nonuniqueness}
+Let $I=\int_\Om a(x)^2\dd x$. Integrating $\sin^2D$ in $B$ gives its mean
+$1/2$, so $\|U\|_2^2=I^2/2$ and the normalized state has density
+\[
+ \rho(x)=2a(x)^2/I .
+\]
+This smooth representative vanishes exactly on $F$ in $\Om$. A compact
+patch of $F$ with positive surface area has positive relative capacity:
+\eqref{circle} in $t$ bounds the squared trace norm by a constant times
+the squared $H^1$ norm, whereas each admissible capacitary test function
+has squared trace norm at least the patch area (up to bounded metric
+factors). Finally $v'=\delta_{2\pi}(t)$ in the one-particle volume
+element is infinitesimally form bounded by the same estimate. Adding it
+on both particles is nonnegative and costs zero on $U$. This proves
+nonuniqueness directly, with the pair interaction fixed.\hfill$\square$
+
+\begin{thebibliography}{9}
+\bibitem{corso} T. Carvalho Corso, \emph{A maximal Hohenberg--Kohn theorem
+for non-interacting systems via potential theory}, arXiv:2607.12852v3 (2026).
+\bibitem{cances} \'E. Canc\`es, T. Duez, J. van Gog, A. B. Lauritsen,
+M. Lewin, J. Oldenburg and J. Toulouse, \emph{Variational and geometric
+time-dependent density-functional theory of electronic systems},
+arXiv:2611.21431v1 (2026).
+\end{thebibliography}
+\end{document}
